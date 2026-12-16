@@ -13,3 +13,7 @@ MIT licensed. Not affiliated with porssisahko.net.
 ## Userscript
 
 `userscript/sahko-badge.user.js` shows the current spot price as a corner pill on Finnish energy sites (Tampermonkey/Violentmonkey). No tracking.
+
+## Userscript version
+
+[Install](https://raw.githubusercontent.com/wiks-sq/sahko-badge/main/userscript/sahko-badge.user.js) with Tampermonkey or Violentmonkey (click the link with the extension enabled).
