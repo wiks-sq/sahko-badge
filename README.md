@@ -17,3 +17,5 @@ MIT licensed. Not affiliated with porssisahko.net.
 ## Userscript version
 
 [Install](https://raw.githubusercontent.com/wiks-sq/sahko-badge/main/userscript/sahko-badge.user.js) with Tampermonkey or Violentmonkey (click the link with the extension enabled).
+
+Telegram: [Pörssisähkö-botti](https://t.me/porssisahko_hinta_bot) — free Finnish spot price alerts (today/tomorrow, cheapest hours, your own price threshold).
