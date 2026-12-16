@@ -9,3 +9,7 @@ A small browser extension (Firefox MV3; Chrome build in `chrome/`) that shows th
 More Finnish tools: https://laskurit.marginnotes.me (calculators) · https://gigs.marginnotes.me (security-header / SSL / email-auth checkers).
 
 MIT licensed. Not affiliated with porssisahko.net.
+
+## Userscript
+
+`userscript/sahko-badge.user.js` shows the current spot price as a corner pill on Finnish energy sites (Tampermonkey/Violentmonkey). No tracking.
