@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Pörssisähkö hinta – Finnish electricity price",
+  "short_name": "Sähkö hinta",
+  "version": "1.0.0",
+  "description": "Current Finnish spot electricity price (c/kWh incl. VAT) on the toolbar badge, with today's and tomorrow's cheapest hours.",
+  "permissions": ["alarms"],
+  "host_permissions": ["https://api.porssisahko.net/*"],
+  "background": {"scripts": ["common.js","background.js"]},
+  "action": {"default_title": "Pörssisähkö", "default_popup": "popup.html", "default_icon": {"48": "icons/icon48.png"}},
+  "icons": {"48": "icons/icon48.png", "128": "icons/icon128.png"},
+  "browser_specific_settings": {"gecko": {"id": "porssisahko-badge@marginnotes.me", "strict_min_version": "115.0", "data_collection_permissions": {"required": ["none"]}}}
+}

@@ -1,0 +1,7 @@
+body{margin:0;padding:14px;width:320px;font:14px system-ui,sans-serif;color:#1b1f24}
+.now{font-size:38px;font-weight:700;line-height:1}.sub{color:#59636e;font-size:12px;margin-bottom:10px}
+.chart{display:flex;align-items:flex-end;gap:1px;height:70px;border-bottom:1px solid #d0d7de}
+.chart i{flex:1;background:#6e7781;min-height:2px}.chart i.cur{background:#0969da}.chart i.low{background:#1a7f37}
+.best{margin:10px 0;font-size:13px}.best b{font-weight:600}
+.cta{display:block;background:#0969da;color:#fff;text-decoration:none;text-align:center;padding:9px;border-radius:6px;font-weight:600}
+.foot{color:#59636e;font-size:11px;margin-top:8px;text-align:center}
