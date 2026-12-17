@@ -19,3 +19,7 @@ MIT licensed. Not affiliated with porssisahko.net.
 [Install](https://raw.githubusercontent.com/wiks-sq/sahko-badge/main/userscript/sahko-badge.user.js) with Tampermonkey or Violentmonkey (click the link with the extension enabled).
 
 Telegram: [Pörssisähkö-botti](https://t.me/porssisahko_hinta_bot) — free Finnish spot price alerts (today/tomorrow, cheapest hours, your own price threshold).
+
+---
+
+Free and open source. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/wikssq) ☕
